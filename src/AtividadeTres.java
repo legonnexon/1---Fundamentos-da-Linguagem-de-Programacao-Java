@@ -13,7 +13,7 @@ public class AtividadeTres {
         System.out.print("Agora informe a altura do retangulo:");
         var altura = scanner.nextInt();
 
-        System.out.printf("Legal! A area do seu Retangulo e de %s", base*altura);
+        System.out.printf("Legal! A area do seu Retangulo e de %s\n", base*altura);
     }
 
 }

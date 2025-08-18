@@ -12,6 +12,6 @@ public class AtividadeQuatro {
         System.out.print("Agora informe a idade de maior valor:");
         var sgdIdade = scanner.nextInt();
 
-        System.out.printf("\nA diferencia entre a idade de voces sao de %s anos!", sgdIdade-prmIdade);
+        System.out.printf("\nA diferencia entre a idade de voces sao de %s anos!\n", sgdIdade-prmIdade);
     }
 }

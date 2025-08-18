@@ -9,6 +9,6 @@ public class AtividadeDois {
         System.out.print("Comece informando o ladinho do seu quadrado:");
         var ladoQuadrado = scanner.nextInt();
 
-        System.out.printf("A area do seu quadrado e de %s", ladoQuadrado*ladoQuadrado);
+        System.out.printf("A area do seu quadrado e de %s\n", ladoQuadrado*ladoQuadrado);
     }
 }
